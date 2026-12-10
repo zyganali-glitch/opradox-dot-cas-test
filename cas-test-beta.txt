@@ -1,0 +1,2 @@
+synthetic-cas-fixture: beta
+value: 29
