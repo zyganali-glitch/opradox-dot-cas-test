@@ -1,0 +1,1 @@
+Synthetic check: the sample square is blue.
